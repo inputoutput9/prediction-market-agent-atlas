@@ -1,27 +1,27 @@
 {
   "cejor6/kalshi-mcp-server": {
-    "stars": 3,
-    "pushed_at": "2026-11-22",
+    "stars": 4,
+    "pushed_at": "2026-11-29",
     "archived": false,
     "latest_version": "0.3.4",
     "released_at": "2026-09-20",
-    "head_sha": "15da616035a4"
+    "head_sha": "6b81b5d19dc6"
   },
   "TexasCoding/kalshi-python-sdk": {
     "stars": 10,
-    "pushed_at": "2026-11-19",
+    "pushed_at": "2026-11-26",
     "archived": false,
-    "latest_version": "22.15.0",
-    "released_at": "2026-11-19",
-    "head_sha": "093bda88a36d"
+    "latest_version": "22.17.0",
+    "released_at": "2026-11-26",
+    "head_sha": "c08806cd0acf"
   },
   "kalshi-python-sync": {
-    "latest_version": "3.36.0",
-    "released_at": "2026-11-11"
+    "latest_version": "3.38.0",
+    "released_at": "2026-11-26"
   },
   "kalshi-typescript": {
-    "latest_version": "3.36.0",
-    "released_at": "2026-11-11"
+    "latest_version": "3.38.0",
+    "released_at": "2026-11-26"
   },
   "ArshKA/pykalshi": {
     "stars": 134,
@@ -64,22 +64,22 @@
     "head_sha": "08fd693c0ff0"
   },
   "Polymarket/agent-skills": {
-    "stars": 201,
+    "stars": 203,
     "pushed_at": "2026-02-19",
     "archived": false,
     "head_sha": "91ee44ae113e"
   },
   "Polymarket/polymarket-cli": {
-    "stars": 2914,
+    "stars": 2918,
     "pushed_at": "2026-05-26",
     "archived": false,
     "head_sha": "9b18b5faf549"
   },
   "Polymarket/ts-sdk": {
     "stars": 48,
-    "pushed_at": "2026-11-23",
+    "pushed_at": "2026-11-30",
     "archived": false,
-    "head_sha": "d1ee414086ea"
+    "head_sha": "d9d105e7aaa7"
   },
   "Polymarket/py-clob-client-v2": {
     "stars": 168,
@@ -98,10 +98,10 @@
     "released_at": "2025-07-25"
   },
   "caiovicentino/polymarket-mcp-server": {
-    "stars": 753,
-    "pushed_at": "2026-09-20",
+    "stars": 764,
+    "pushed_at": "2026-11-25",
     "archived": false,
-    "head_sha": "21f65f319ff0"
+    "head_sha": "c81ac99980b2"
   },
   "demwick/polymarket-agent-mcp": {
     "stars": 20,
@@ -110,7 +110,7 @@
     "head_sha": "ebe901cf87e5"
   },
   "ozgureyilmaz/polymarket-mcp": {
-    "stars": 48,
+    "stars": 49,
     "pushed_at": "2026-01-11",
     "archived": false,
     "head_sha": "966055688d5e"
@@ -122,13 +122,13 @@
     "head_sha": "3b067c590523"
   },
   "guangxiangdebizi/PolyMarket-MCP": {
-    "stars": 13,
+    "stars": 14,
     "pushed_at": "2025-07-29",
     "archived": false,
     "head_sha": "c1c41ea772a6"
   },
   "berlinbra/polymarket-mcp": {
-    "stars": 144,
+    "stars": 143,
     "pushed_at": "2025-06-06",
     "archived": false,
     "head_sha": "0b36c7169c85"
@@ -140,7 +140,7 @@
     "head_sha": "9d9b6a07d0dd"
   },
   "Polymarket/agents": {
-    "stars": 3817,
+    "stars": 3818,
     "pushed_at": "2024-11-05",
     "archived": true,
     "head_sha": "081f2b5594c3"
@@ -164,7 +164,7 @@
     "head_sha": "63d805b879c0"
   },
   "pmxt-dev/pmxt": {
-    "stars": 2218,
+    "stars": 2229,
     "pushed_at": "2026-09-30",
     "archived": false,
     "latest_version": "2.54.0",
@@ -178,7 +178,7 @@
     "head_sha": "7c15fad9ab32"
   },
   "agent-next/polymarket-paper-trader": {
-    "stars": 509,
+    "stars": 506,
     "pushed_at": "2026-11-01",
     "archived": false,
     "head_sha": "55bb35b79568",
@@ -186,19 +186,19 @@
     "released_at": "2026-10-15"
   },
   "braedonsaunders/homerun": {
-    "stars": 228,
+    "stars": 234,
     "pushed_at": "2026-10-27",
     "archived": false,
     "head_sha": "6cb8ea5614e7"
   },
   "machina-sports/sports-skills": {
-    "stars": 273,
-    "pushed_at": "2026-11-20",
+    "stars": 275,
+    "pushed_at": "2026-11-30",
     "archived": false,
-    "head_sha": "756d01920fba"
+    "head_sha": "01f285c7dd8c"
   },
   "alsk1992/CloddsBot": {
-    "stars": 3125,
+    "stars": 3144,
     "pushed_at": "2026-11-13",
     "archived": false,
     "head_sha": "c930628c47a4"
@@ -217,15 +217,15 @@
   },
   "SpartanLabsXyz/simmer-sdk": {
     "stars": 56,
-    "pushed_at": "2026-11-20",
+    "pushed_at": "2026-11-30",
     "archived": false,
-    "head_sha": "f5efcda70ef8"
+    "head_sha": "f973118b5931"
   },
   "HarrierOnChain/Prediction-Markets-Trading-Bot-Toolkits": {
-    "stars": 539,
-    "pushed_at": "2026-11-04",
+    "stars": 549,
+    "pushed_at": "2026-11-24",
     "archived": false,
-    "head_sha": "71c0e4ff9e29"
+    "head_sha": "02e0aa2605fc"
   },
   "casatrick/polymarket-arbitrage-bot-python": {
     "stars": 450,
@@ -242,7 +242,7 @@
     "removed": true
   },
   "radioman/polymarket-arbitrage-trading-bot": {
-    "stars": 655,
+    "stars": 659,
     "pushed_at": "2026-11-16",
     "archived": false,
     "head_sha": "207e5c29a4ae"
@@ -260,13 +260,14 @@
     "stars": 371,
     "pushed_at": "2026-04-03",
     "archived": false,
-    "head_sha": "29865f4abeef"
+    "head_sha": "29865f4abeef",
+    "removed": true
   },
   "reunios2024/cortex-sentinel-trading-nexus": {
     "stars": 125,
-    "pushed_at": "2026-11-23",
+    "pushed_at": "2026-11-30",
     "archived": false,
-    "head_sha": "319a0ceb4b83"
+    "head_sha": "67fdc526d113"
   },
   "hanshaze/Awesome-Prediction-Market-Trading-Tools": {
     "stars": 191,

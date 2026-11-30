@@ -66,7 +66,7 @@ Weighted total → tier: **S** (≥80%) · **A** (≥65%) · **B** (≥45%) · *
 
 <!-- BEGIN GENERATED RANKINGS (bun scripts/generate-readme.ts) -->
 
-> **44 entries** · curated scores last human-reviewed **2026-07-23** · liveness data as of **2026-11-23** (auto-refreshed weekly by the [scan workflow](.github/workflows/scan.yml)). Each entry shows an **identity row** (repo · grade · weighted score / 55), a short description, then a **per-axis row** — provenance/capability/safety/agent-fit, 0–5 each with a colored marker (🟢 ≥4 · 🟡 3 · 🔴 ≤2); maintenance is computed from activity, see [methodology](docs/methodology.md). The badge strip is live GitHub/registry health. Automated static security scans per agent-facing repo live in [docs/skillspector/](docs/skillspector/README.md).
+> **44 entries** · curated scores last human-reviewed **2026-07-23** · liveness data as of **2026-11-30** (auto-refreshed weekly by the [scan workflow](.github/workflows/scan.yml)). Each entry shows an **identity row** (repo · grade · weighted score / 55), a short description, then a **per-axis row** — provenance/capability/safety/agent-fit, 0–5 each with a colored marker (🟢 ≥4 · 🟡 3 · 🔴 ≤2); maintenance is computed from activity, see [methodology](docs/methodology.md). The badge strip is live GitHub/registry health. Automated static security scans per agent-facing repo live in [docs/skillspector/](docs/skillspector/README.md).
 
 ### Kalshi
 
@@ -241,6 +241,19 @@ Python sibling: Polymarket/py-sdk. Check the registry for the actual published p
 
 | Repo | Grade | Score |
 |---|---|---|
+| [polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) by [caiovicentino](https://github.com/caiovicentino) | 🟡 A-tier | 42/55 |
+
+Functional and safety-conscious in code, but treat as a reference implementation rather than a trust anchor until provenance concerns age out.
+
+| provenance: 🔴 1/5 | capability: 🟢 5/5 | safety: 🟢 4/5 | agent-fit: 🟢 4/5 | category: `mcp-server` |
+|---|---|---|---|---|
+
+<img src="https://img.shields.io/github/last-commit/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
+
+---
+
+| Repo | Grade | Score |
+|---|---|---|
 | [polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp) by [demwick](https://github.com/demwick) | 🟡 A-tier | 42/55 |
 
 Best engineering posture among community Polymarket MCPs; depth of the advanced tools (copy-trading, backtest) not independently audited.
@@ -249,19 +262,6 @@ Best engineering posture among community Polymarket MCPs; depth of the advanced 
 |---|---|---|---|---|
 
 <img src="https://img.shields.io/github/last-commit/demwick/polymarket-agent-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/demwick/polymarket-agent-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/demwick/polymarket-agent-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
-
----
-
-| Repo | Grade | Score |
-|---|---|---|
-| [polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) by [caiovicentino](https://github.com/caiovicentino) | 🟡 A-tier | 40/55 |
-
-Functional and safety-conscious in code, but treat as a reference implementation rather than a trust anchor until provenance concerns age out.
-
-| provenance: 🔴 1/5 | capability: 🟢 5/5 | safety: 🟢 4/5 | agent-fit: 🟢 4/5 | category: `mcp-server` |
-|---|---|---|---|---|
-
-<img src="https://img.shields.io/github/last-commit/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/caiovicentino/polymarket-mcp-server?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
 
 ---
 
@@ -436,19 +436,6 @@ The cross-venue abstraction layer. Self-host for anything involving real keys.
 
 | Repo | Grade | Score |
 |---|---|---|
-| [homerun](https://github.com/braedonsaunders/homerun) by [braedonsaunders](https://github.com/braedonsaunders) | 🟡 A-tier | 37/55 |
-
-Architecture reference for cross-venue strategy infra. AGPL — read it, don't vendor it into proprietary code.
-
-| provenance: 🔴 2/5 | capability: 🟢 4/5 | safety: 🟡 3/5 | agent-fit: 🟡 3/5 | category: `agent-framework` |
-|---|---|---|---|---|
-
-<img src="https://img.shields.io/github/last-commit/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
-
----
-
-| Repo | Grade | Score |
-|---|---|---|
 | [simmer-sdk](https://github.com/SpartanLabsXyz/simmer-sdk) by [SpartanLabsXyz](https://github.com/SpartanLabsXyz) | 🟡 A-tier | 37/55 |
 
 Young; watch.
@@ -470,6 +457,19 @@ Multi-venue read-only scanner.
 |---|---|---|---|---|
 
 <img src="https://img.shields.io/github/last-commit/JamesANZ/prediction-market-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/JamesANZ/prediction-market-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/JamesANZ/prediction-market-mcp?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
+
+---
+
+| Repo | Grade | Score |
+|---|---|---|
+| [homerun](https://github.com/braedonsaunders/homerun) by [braedonsaunders](https://github.com/braedonsaunders) | 🔵 B-tier | 35/55 |
+
+Architecture reference for cross-venue strategy infra. AGPL — read it, don't vendor it into proprietary code.
+
+| provenance: 🔴 2/5 | capability: 🟢 4/5 | safety: 🟡 3/5 | agent-fit: 🟡 3/5 | category: `agent-framework` |
+|---|---|---|---|---|
+
+<img src="https://img.shields.io/github/last-commit/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit"> <img src="https://img.shields.io/github/stars/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars"> <img src="https://img.shields.io/github/license/braedonsaunders/homerun?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">
 
 ---
 
@@ -524,7 +524,7 @@ Entries matching known scam-repo signatures (buying stars, README-only "bots", d
 
 | Repo | Status | Evidence |
 |---|---|---|
-| `brodyautomates/polymarket-pipeline` | 🚩 flagged | 2026-07-23: matches signatures — 367★ four days after creation |
+| `brodyautomates/polymarket-pipeline` | 🪦 taken down since flagging | 2026-07-23: matches signatures — 367★ four days after creation |
 | `casatrick/polymarket-arbitrage-bot-python` | 🪦 taken down since flagging | 2026-07-23: matches signatures — arbitrage-bot pitch, engagement pattern inconsistent with history |
 | `Cortex-AI-Network/polymarket-copy-trading-bot` | 🪦 taken down since flagging | 2026-07-23: matches signatures — copy-trading pitch, org pattern typical of drainer campaigns |
 | `cryptomoonday/polymarket-arbitrage-bot` | 🪦 taken down since flagging | 2026-07-23: matches signatures — arbitrage-bot pitch, low-provenance account |
