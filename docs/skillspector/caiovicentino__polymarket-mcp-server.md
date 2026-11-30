@@ -10,10 +10,10 @@
 | Scanner risk score | 100/100 |
 | Scanner severity | CRITICAL |
 | Scanner recommendation | DO_NOT_INSTALL |
-| Post-baseline counts | 🔴 4 C · 🟠 315 H · 🟡 170 M · ⚪ 9 L |
+| Post-baseline counts | 🔴 6 C · 🟠 318 H · 🟡 168 M · ⚪ 10 L |
 | Suppressed by baseline | 0 |
 | Coverage | 100% (partial — LLM meta-analysis skipped) |
-| Scanned head_sha | `21f65f319ff0` |
+| Scanned head_sha | `c81ac99980b2` |
 
 **Baseline:** none yet — counts are raw static signal, expect false positives. See [baselines](../../data/skillspector-baselines/README.md).
 
@@ -25,6 +25,8 @@
 | 🔴 Critical | `pyproject.toml:20` | Supply Chain | 0.9 | httpx |
 | 🔴 Critical | `pyproject.toml:39` | Supply Chain | 0.9 | black |
 | 🔴 Critical | `pyproject.toml:54` | Supply Chain | 0.9 | pyyaml |
+| 🔴 Critical | `requirements-frozen.txt:8` | Supply Chain | 0.9 | Authlib==1.8.0 |
+| 🔴 Critical | `requirements-frozen.txt:12` | Supply Chain | 0.9 | certifi==2026.7.22 |
 | 🟠 High | `demo_mcp_tools.py:268` | Privilege Escalation | 0.6 | .env |
 | 🟠 High | `DOCKER_INFRASTRUCTURE_COMPLETE.md:43` | Privilege Escalation | 0.7 | secret.yaml |
 | 🟠 High | `docker-compose.prod.yml:10` | Privilege Escalation | 0.6 | .env |
@@ -69,8 +71,6 @@
 | 🟠 High | `pyproject.toml:21` | Supply Chain | 0.8 | pydantic |
 | 🟠 High | `pyproject.toml:23` | Supply Chain | 0.8 | fastapi |
 | 🟠 High | `pyproject.toml:24` | Supply Chain | 0.8 | uvicorn |
-| 🟠 High | `pyproject.toml:25` | Supply Chain | 0.8 | jinja2 |
-| 🟠 High | `pyproject.toml:31` | Supply Chain | 0.8 | pytest |
 
-_…and 448 more finding(s) — see the artifact JSON._
+_…and 452 more finding(s) — see the artifact JSON._
 

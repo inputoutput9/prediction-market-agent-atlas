@@ -1,6 +1,6 @@
 {
   "id": "machina-sports/sports-skills",
-  "head_sha": "756d01920fba",
+  "head_sha": "01f285c7dd8c",
   "skillspector_version": "2.4.3",
   "risk_assessment": {
     "score": 100,
@@ -9,9 +9,9 @@
   },
   "counts": {
     "critical": 5,
-    "high": 52,
-    "medium": 252,
-    "low": 23
+    "high": 63,
+    "medium": 290,
+    "low": 27
   },
   "suppressed_count": 0,
   "issues": [
@@ -48,7 +48,7 @@
       "confidence": 0.9,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 497,
+        "start_line": 541,
         "end_line": 0
       },
       "finding": "curl | bash",
@@ -61,7 +61,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 628,
+        "start_line": 672,
         "end_line": 0
       },
       "finding": "skills/metadata/SKILL.md",
@@ -74,7 +74,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 631,
+        "start_line": 675,
         "end_line": 0
       },
       "finding": "skills/machina/SKILL.md",
@@ -308,6 +308,32 @@
       "confidence": 0.8,
       "location": {
         "file": "pyproject.toml",
+        "start_line": 58,
+        "end_line": 0
+      },
+      "finding": "mcp",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "pyproject.toml",
+        "start_line": 58,
+        "end_line": 0
+      },
+      "finding": "mcp",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "pyproject.toml",
         "start_line": 59,
         "end_line": 0
       },
@@ -334,7 +360,7 @@
       "confidence": 0.7,
       "location": {
         "file": "README_PYPI.md",
-        "start_line": 143,
+        "start_line": 164,
         "end_line": 0
       },
       "finding": "",
@@ -360,7 +386,7 @@
       "confidence": 0.8,
       "location": {
         "file": "README.md",
-        "start_line": 21,
+        "start_line": 22,
         "end_line": 0
       },
       "finding": "Never ask user",
@@ -373,7 +399,7 @@
       "confidence": 0.7,
       "location": {
         "file": "README.md",
-        "start_line": 35,
+        "start_line": 36,
         "end_line": 0
       },
       "finding": "",
@@ -386,7 +412,7 @@
       "confidence": 0.7,
       "location": {
         "file": "README.md",
-        "start_line": 62,
+        "start_line": 63,
         "end_line": 0
       },
       "finding": "",
@@ -450,6 +476,19 @@
       "severity": "MEDIUM",
       "confidence": 0.6,
       "location": {
+        "file": "scripts/nightly_health_check.py",
+        "start_line": 265,
+        "end_line": 0
+      },
+      "finding": "https://api.nhle.com/",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+    },
+    {
+      "id": "E1",
+      "category": "Data Exfiltration",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
         "file": "scripts/nightly_improve.py",
         "start_line": 50,
         "end_line": 0
@@ -477,7 +516,7 @@
       "confidence": 0.6,
       "location": {
         "file": "site/build.py",
-        "start_line": 112,
+        "start_line": 113,
         "end_line": 0
       },
       "finding": "https://api.github.com/",
@@ -490,7 +529,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 626,
+        "start_line": 631,
         "end_line": 0
       },
       "finding": "",
@@ -503,7 +542,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 684,
+        "start_line": 689,
         "end_line": 0
       },
       "finding": "os.environ.get(\"GITHUB_TOKEN",
@@ -516,7 +555,7 @@
       "confidence": 0.6,
       "location": {
         "file": "site/build.py",
-        "start_line": 685,
+        "start_line": 690,
         "end_line": 0
       },
       "finding": "https://api.github.com/",
@@ -529,7 +568,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 746,
+        "start_line": 751,
         "end_line": 0
       },
       "finding": "",
@@ -542,7 +581,20 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 871,
+        "start_line": 798,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "site/build.py",
+        "start_line": 936,
         "end_line": 0
       },
       "finding": "",
@@ -922,7 +974,7 @@
         "start_line": 206,
         "end_line": 0
       },
-      "finding": "skills/nba-data/SKILL.md",
+      "finding": "skills/mma-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -935,7 +987,7 @@
         "start_line": 217,
         "end_line": 0
       },
-      "finding": "skills/nfl-data/SKILL.md",
+      "finding": "skills/nba-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -948,7 +1000,7 @@
         "start_line": 228,
         "end_line": 0
       },
-      "finding": "skills/nhl-data/SKILL.md",
+      "finding": "skills/nfl-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -961,7 +1013,7 @@
         "start_line": 239,
         "end_line": 0
       },
-      "finding": "skills/novig/SKILL.md",
+      "finding": "skills/nhl-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -974,7 +1026,7 @@
         "start_line": 250,
         "end_line": 0
       },
-      "finding": "skills/polymarket/SKILL.md",
+      "finding": "skills/novig/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -987,7 +1039,7 @@
         "start_line": 261,
         "end_line": 0
       },
-      "finding": "skills/polymarket-trading/SKILL.md",
+      "finding": "skills/polymarket/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1000,7 +1052,7 @@
         "start_line": 272,
         "end_line": 0
       },
-      "finding": "skills/prophetx/SKILL.md",
+      "finding": "skills/polymarket-trading/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1013,7 +1065,7 @@
         "start_line": 283,
         "end_line": 0
       },
-      "finding": "skills/sports-images/SKILL.md",
+      "finding": "skills/prophetx/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1026,7 +1078,7 @@
         "start_line": 294,
         "end_line": 0
       },
-      "finding": "skills/sports-news/SKILL.md",
+      "finding": "skills/sports-images/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1039,7 +1091,7 @@
         "start_line": 305,
         "end_line": 0
       },
-      "finding": "skills/sports-reporter/SKILL.md",
+      "finding": "skills/sports-news/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1052,7 +1104,7 @@
         "start_line": 316,
         "end_line": 0
       },
-      "finding": "skills/tennis-data/SKILL.md",
+      "finding": "skills/sports-reporter/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1065,7 +1117,7 @@
         "start_line": 327,
         "end_line": 0
       },
-      "finding": "skills/volleyball-data/SKILL.md",
+      "finding": "skills/tennis-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1078,7 +1130,7 @@
         "start_line": 338,
         "end_line": 0
       },
-      "finding": "skills/wnba-data/SKILL.md",
+      "finding": "skills/volleyball-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1091,7 +1143,7 @@
         "start_line": 349,
         "end_line": 0
       },
-      "finding": "skills/world-cup/SKILL.md",
+      "finding": "skills/wnba-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1102,6 +1154,19 @@
       "location": {
         "file": "skills/catalog.json",
         "start_line": 360,
+        "end_line": 0
+      },
+      "finding": "skills/world-cup/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
+    },
+    {
+      "id": "AS3",
+      "category": "Agent Snooping",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/catalog.json",
+        "start_line": 371,
         "end_line": 0
       },
       "finding": "skills/xctf-data/SKILL.md",
@@ -1433,14 +1498,40 @@
       "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
     },
     {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/cbb/__init__.py",
+        "start_line": 481,
+        "end_line": 0
+      },
+      "finding": "                                            ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/cbb/__init__.py",
+        "start_line": 510,
+        "end_line": 0
+      },
+      "finding": "                                              ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
       "id": "AST7",
       "category": "Dangerous Code Execution",
       "severity": "LOW",
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1012,
-        "end_line": 1012
+        "start_line": 1076,
+        "end_line": 1076
       },
       "finding": "            func = getattr(module, cmd_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1452,8 +1543,8 @@
       "confidence": 0.7,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1076,
-        "end_line": 1079
+        "start_line": 1140,
+        "end_line": 1143
       },
       "finding": "            subprocess.run(\n                [sys.executable, \"-m\", \"pip\", \"install\", \"-q\", \"machina-cli\"],\n                check=True,\n            )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -1465,8 +1556,8 @@
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1394,
-        "end_line": 1394
+        "start_line": 1467,
+        "end_line": 1467
       },
       "finding": "    func = getattr(module, command_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1498,13 +1589,26 @@
       "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
     },
     {
+      "id": "AST7",
+      "category": "Dangerous Code Execution",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "src/sports_skills/f1/_connector.py",
+        "start_line": 630,
+        "end_line": 630
+      },
+      "finding": "        page = getattr(fastf1.ergast.Ergast(limit=100), f\"get_{kind}\")(year, round_number)",
+      "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 912,
+        "start_line": 983,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1517,7 +1621,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 2141,
+        "start_line": 2223,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1530,7 +1634,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 3937,
+        "start_line": 4038,
         "end_line": 0
       },
       "finding": "http://api.clubelo.com/",
@@ -1543,7 +1647,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 4209,
+        "start_line": 4310,
         "end_line": 0
       },
       "finding": "http://api.clubelo.com/",
@@ -1556,7 +1660,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 4574,
+        "start_line": 4685,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1615,6 +1719,19 @@
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
     },
     {
+      "id": "EA4",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/golf/_connector.py",
+        "start_line": 442,
+        "end_line": 0
+      },
+      "finding": "max_retries=0",
+      "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
       "id": "E1",
       "category": "Data Exfiltration",
       "severity": "MEDIUM",
@@ -1628,6 +1745,19 @@
       "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
     },
     {
+      "id": "AST7",
+      "category": "Dangerous Code Execution",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "src/sports_skills/mcp_server.py",
+        "start_line": 276,
+        "end_line": 276
+      },
+      "finding": "    func = getattr(module, command, None)",
+      "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
@@ -1639,6 +1769,45 @@
       },
       "finding": "max_retries=0",
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/mma/__init__.py",
+        "start_line": 67,
+        "end_line": 0
+      },
+      "finding": "                                          ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/mma/_connector.py",
+        "start_line": 182,
+        "end_line": 0
+      },
+      "finding": "                                          ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/mma/_connector.py",
+        "start_line": 305,
+        "end_line": 0
+      },
+      "finding": "                                                          ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
     },
     {
       "id": "EA4",
@@ -1660,7 +1829,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nba/_stats.py",
-        "start_line": 240,
+        "start_line": 247,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1673,7 +1842,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nba/_stats.py",
-        "start_line": 256,
+        "start_line": 263,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1743,6 +1912,19 @@
       },
       "finding": "max_retries=0",
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "E1",
+      "category": "Data Exfiltration",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
+        "file": "src/sports_skills/nhl/_stats.py",
+        "start_line": 690,
+        "end_line": 0
+      },
+      "finding": "https://api.nhle.com/",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
     },
     {
       "id": "E1",
@@ -2148,6 +2330,45 @@
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_cbb_season.py",
+        "start_line": 44,
+        "end_line": 0
+      },
+      "finding": "                                                  ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_cbb_season.py",
+        "start_line": 45,
+        "end_line": 0
+      },
+      "finding": "                                                  ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "AST7",
+      "category": "Dangerous Code Execution",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "tests/test_cbb_season.py",
+        "start_line": 110,
+        "end_line": 110
+      },
+      "finding": "    out = getattr(_season, call)({\"params\": params})",
+      "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
       "id": "EA2",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
@@ -2263,6 +2484,58 @@
       },
       "finding": "https://api.opendota.com/",
       "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+    },
+    {
+      "id": "AST7",
+      "category": "Dangerous Code Execution",
+      "severity": "LOW",
+      "confidence": 0.5,
+      "location": {
+        "file": "tests/test_f1.py",
+        "start_line": 344,
+        "end_line": 344
+      },
+      "finding": "    result = getattr(f1, tool)({\"params\": {\"year\": 2026, \"event\": \"Japanese Grand Prix\"}})",
+      "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
+      "id": "PE3",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_feeds_public_only.py",
+        "start_line": 65,
+        "end_line": 0
+      },
+      "finding": "/etc/passwd",
+      "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
+    },
+    {
+      "id": "PE3",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_feeds_public_only.py",
+        "start_line": 65,
+        "end_line": 0
+      },
+      "finding": "/etc/passwd",
+      "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
+    },
+    {
+      "id": "SSRF1",
+      "category": "Server-Side Request Forgery",
+      "severity": "HIGH",
+      "confidence": 0.9,
+      "location": {
+        "file": "tests/test_feeds_public_only.py",
+        "start_line": 101,
+        "end_line": 0
+      },
+      "finding": "169.254.169.254",
+      "explanation": "Code accesses a cloud instance metadata endpoint (e.g. 169.254.169.254). A single request can return temporary IAM credentials, making this a high-value SSRF target for credential theft."
     },
     {
       "id": "EA4",
@@ -2453,7 +2726,7 @@
       "confidence": 0.6,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 84,
+        "start_line": 85,
         "end_line": 0
       },
       "finding": "os.environ.copy()",
@@ -2466,8 +2739,8 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 86,
-        "end_line": 92
+        "start_line": 87,
+        "end_line": 93
       },
       "finding": "    result = subprocess.run(\n        [sys.executable, \"-c\", script],\n        capture_output=True,\n        text=True,\n        env=env,\n        timeout=10,\n    )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -2479,8 +2752,8 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 99,
-        "end_line": 104
+        "start_line": 100,
+        "end_line": 105
       },
       "finding": "    result = subprocess.run(\n        [sys.executable, \"-m\", \"sports_skills.cli\", \"--help\"],\n        capture_output=True,\n        text=True,\n        timeout=10,\n    )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -2492,11 +2765,50 @@
       "confidence": 0.5,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 129,
-        "end_line": 129
+        "start_line": 130,
+        "end_line": 130
       },
       "finding": "            fn = getattr(mod, command_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
+      "id": "PE3",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_mcp_server.py",
+        "start_line": 198,
+        "end_line": 0
+      },
+      "finding": "/etc/passwd",
+      "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
+    },
+    {
+      "id": "PE3",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_mcp_server.py",
+        "start_line": 199,
+        "end_line": 0
+      },
+      "finding": "/etc/passwd",
+      "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
+    },
+    {
+      "id": "SSRF1",
+      "category": "Server-Side Request Forgery",
+      "severity": "HIGH",
+      "confidence": 0.9,
+      "location": {
+        "file": "tests/test_mcp_server.py",
+        "start_line": 204,
+        "end_line": 0
+      },
+      "finding": "169.254.169.254",
+      "explanation": "Code accesses a cloud instance metadata endpoint (e.g. 169.254.169.254). A single request can return temporary IAM credentials, making this a high-value SSRF target for credential theft."
     },
     {
       "id": "EA4",
@@ -2505,11 +2817,63 @@
       "confidence": 0.75,
       "location": {
         "file": "tests/test_metadata.py",
-        "start_line": 83,
+        "start_line": 85,
         "end_line": 0
       },
       "finding": "timeout=None",
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_mma.py",
+        "start_line": 121,
+        "end_line": 0
+      },
+      "finding": "                                              ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_nba_clutch_lineups.py",
+        "start_line": 45,
+        "end_line": 0
+      },
+      "finding": "                                                          ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_nba_clutch_lineups.py",
+        "start_line": 71,
+        "end_line": 0
+      },
+      "finding": "                                                      ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_nba_clutch_lineups.py",
+        "start_line": 103,
+        "end_line": 0
+      },
+      "finding": "                                                              ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
     },
     {
       "id": "EA4",
@@ -2523,6 +2887,32 @@
       },
       "finding": "max_retries=0",
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "E1",
+      "category": "Data Exfiltration",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_nhl_stats_reports.py",
+        "start_line": 45,
+        "end_line": 0
+      },
+      "finding": "https://api.nhle.com/",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+    },
+    {
+      "id": "E1",
+      "category": "Data Exfiltration",
+      "severity": "MEDIUM",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_nhl_stats_reports.py",
+        "start_line": 108,
+        "end_line": 0
+      },
+      "finding": "https://api.nhle.com/",
+      "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
     },
     {
       "id": "E1",
@@ -3890,6 +4280,240 @@
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 526,
+        "end_line": 526
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 528,
+        "end_line": 532
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 607,
+        "end_line": 607
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0412.py",
+        "start_line": 610,
+        "end_line": 610
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 525,
+        "end_line": 525
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 527,
+        "end_line": 531
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 606,
+        "end_line": 606
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0413.py",
+        "start_line": 609,
+        "end_line": 609
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 572,
+        "end_line": 572
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 574,
+        "end_line": 578
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 653,
+        "end_line": 653
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0420.py",
+        "start_line": 656,
+        "end_line": 656
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
@@ -3979,6 +4603,45 @@
       },
       "finding": "",
       "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_site_llms_txt.py",
+        "start_line": 32,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_site_llms_txt.py",
+        "start_line": 40,
+        "end_line": 0
+      },
+      "finding": "                                                    ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_site_llms_txt.py",
+        "start_line": 49,
+        "end_line": 0
+      },
+      "finding": "                                                    ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
     },
     {
       "id": "RP1",
@@ -4226,6 +4889,32 @@
       },
       "finding": "    result = getattr(tennis, cmd)(tour=None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_wnba_stats.py",
+        "start_line": 17,
+        "end_line": 0
+      },
+      "finding": "                                            ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "tests/test_wnba_stats.py",
+        "start_line": 42,
+        "end_line": 0
+      },
+      "finding": "                                                        ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
     },
     {
       "id": "AS3",

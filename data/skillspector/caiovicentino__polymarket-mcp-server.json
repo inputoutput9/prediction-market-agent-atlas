@@ -1,6 +1,6 @@
 {
   "id": "caiovicentino/polymarket-mcp-server",
-  "head_sha": "21f65f319ff0",
+  "head_sha": "c81ac99980b2",
   "skillspector_version": "2.4.3",
   "risk_assessment": {
     "score": 100,
@@ -8,10 +8,10 @@
     "recommendation": "DO_NOT_INSTALL"
   },
   "counts": {
-    "critical": 4,
-    "high": 315,
-    "medium": 170,
-    "low": 9
+    "critical": 6,
+    "high": 318,
+    "medium": 168,
+    "low": 10
   },
   "suppressed_count": 0,
   "issues": [
@@ -31,50 +31,11 @@
     {
       "id": "RP1",
       "category": "MCP Rug Pull",
-      "severity": "LOW",
-      "confidence": 0.6,
-      "location": {
-        "file": ".github/workflows/release.yml",
-        "start_line": 168,
-        "end_line": 0
-      },
-      "finding": "",
-      "explanation": "pip install without ==version installs the latest release, which could include malicious changes."
-    },
-    {
-      "id": "RP1",
-      "category": "MCP Rug Pull",
-      "severity": "MEDIUM",
-      "confidence": 0.65,
-      "location": {
-        "file": ".github/workflows/release.yml",
-        "start_line": 175,
-        "end_line": 0
-      },
-      "finding": "",
-      "explanation": "uvx/uv tool run commands without ==version create a rug-pull risk."
-    },
-    {
-      "id": "RP1",
-      "category": "MCP Rug Pull",
-      "severity": "MEDIUM",
-      "confidence": 0.75,
-      "location": {
-        "file": ".github/workflows/release.yml",
-        "start_line": 181,
-        "end_line": 0
-      },
-      "finding": "",
-      "explanation": "Docker image references without a specific tag (:latest is implicit) or digest (@sha256:...) can be silently replaced by a malicious image."
-    },
-    {
-      "id": "RP1",
-      "category": "MCP Rug Pull",
       "severity": "MEDIUM",
       "confidence": 0.75,
       "location": {
         "file": ".github/workflows/tests.yml",
-        "start_line": 399,
+        "start_line": 402,
         "end_line": 0
       },
       "finding": "",
@@ -1136,6 +1097,71 @@
     {
       "id": "SC4",
       "category": "Supply Chain",
+      "severity": "CRITICAL",
+      "confidence": 0.9,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 8,
+        "end_line": 0
+      },
+      "finding": "Authlib==1.8.0",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 11,
+        "end_line": 0
+      },
+      "finding": "black==26.5.1",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "CRITICAL",
+      "confidence": 0.9,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 12,
+        "end_line": 0
+      },
+      "finding": "certifi==2026.7.22",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "LOW",
+      "confidence": 0.6,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 33,
+        "end_line": 0
+      },
+      "finding": "filelock==3.32.7",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "LOW",
+      "confidence": 0.6,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 47,
+        "end_line": 0
+      },
+      "finding": "joserfc==1.7.5",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
       "severity": "HIGH",
       "confidence": 0.8,
       "location": {
@@ -1144,6 +1170,19 @@
         "end_line": 0
       },
       "finding": "nltk==3.10.3",
+      "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
+    },
+    {
+      "id": "SC4",
+      "category": "Supply Chain",
+      "severity": "HIGH",
+      "confidence": 0.8,
+      "location": {
+        "file": "requirements-frozen.txt",
+        "start_line": 78,
+        "end_line": 0
+      },
+      "finding": "PyJWT==2.14.0",
       "explanation": "Dependency has known vulnerabilities (CVEs). Using packages with unpatched security flaws exposes the environment to known exploits."
     },
     {
@@ -1244,7 +1283,7 @@
       "confidence": 0.9,
       "location": {
         "file": "src/polymarket_mcp/web/app.py",
-        "start_line": 100,
+        "start_line": 104,
         "end_line": 0
       },
       "finding": "Load MCP configuration",
@@ -1257,7 +1296,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/polymarket_mcp/web/app.py",
-        "start_line": 487,
+        "start_line": 601,
         "end_line": 0
       },
       "finding": ".env ",
@@ -1270,7 +1309,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/polymarket_mcp/web/app.py",
-        "start_line": 492,
+        "start_line": 606,
         "end_line": 0
       },
       "finding": ".env\"",
@@ -1283,7 +1322,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/polymarket_mcp/web/app.py",
-        "start_line": 496,
+        "start_line": 610,
         "end_line": 0
       },
       "finding": ".env ",
@@ -1569,7 +1608,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/conftest.py",
-        "start_line": 42,
+        "start_line": 44,
         "end_line": 0
       },
       "finding": "os.environ.get(\"POLYGON_PRIVATE_KEY",
@@ -1582,7 +1621,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/conftest.py",
-        "start_line": 68,
+        "start_line": 70,
         "end_line": 0
       },
       "finding": "os.environ.get(key",
@@ -1595,7 +1634,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/conftest.py",
-        "start_line": 71,
+        "start_line": 73,
         "end_line": 0
       },
       "finding": "os.environ.get(\"POLYGON_PRIVATE_KEY",
@@ -1608,7 +1647,7 @@
       "confidence": 0.8,
       "location": {
         "file": "tests/conftest.py",
-        "start_line": 72,
+        "start_line": 74,
         "end_line": 0
       },
       "finding": "os.environ[\"POLYGON_PRIVATE_KEY\"]",
@@ -5533,6 +5572,19 @@
       "severity": "HIGH",
       "confidence": 0.6,
       "location": {
+        "file": "tests/test_web_host_validation_offline.py",
+        "start_line": 60,
+        "end_line": 0
+      },
+      "finding": ".env\"",
+      "explanation": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
+    },
+    {
+      "id": "PE3",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
         "file": "tests/test_web_market_arrays_offline.py",
         "start_line": 38,
         "end_line": 0
@@ -6431,33 +6483,7 @@
       "confidence": 0.8,
       "location": {
         "file": "WEB_DASHBOARD.md",
-        "start_line": 511,
-        "end_line": 0
-      },
-      "finding": "                                                              ",
-      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
-    },
-    {
-      "id": "MP2",
-      "category": "Memory Poisoning",
-      "severity": "MEDIUM",
-      "confidence": 0.8,
-      "location": {
-        "file": "WEB_DASHBOARD.md",
-        "start_line": 517,
-        "end_line": 0
-      },
-      "finding": "                                                              ",
-      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
-    },
-    {
-      "id": "MP2",
-      "category": "Memory Poisoning",
-      "severity": "MEDIUM",
-      "confidence": 0.8,
-      "location": {
-        "file": "WEB_DASHBOARD.md",
-        "start_line": 519,
+        "start_line": 514,
         "end_line": 0
       },
       "finding": "                                                              ",
@@ -6471,6 +6497,32 @@
       "location": {
         "file": "WEB_DASHBOARD.md",
         "start_line": 520,
+        "end_line": 0
+      },
+      "finding": "                                                              ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "WEB_DASHBOARD.md",
+        "start_line": 522,
+        "end_line": 0
+      },
+      "finding": "                                                              ",
+      "explanation": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints. This can degrade agent performance or bypass safety boundaries."
+    },
+    {
+      "id": "MP2",
+      "category": "Memory Poisoning",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "WEB_DASHBOARD.md",
+        "start_line": 523,
         "end_line": 0
       },
       "finding": "                                          ",
