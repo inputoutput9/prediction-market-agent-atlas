@@ -10,10 +10,10 @@
 | Scanner risk score | 100/100 |
 | Scanner severity | CRITICAL |
 | Scanner recommendation | DO_NOT_INSTALL |
-| Post-baseline counts | 🔴 5 C · 🟠 63 H · 🟡 290 M · ⚪ 27 L |
+| Post-baseline counts | 🔴 5 C · 🟠 64 H · 🟡 303 M · ⚪ 27 L |
 | Suppressed by baseline | 0 |
 | Coverage | 100% (partial — LLM meta-analysis skipped) |
-| Scanned head_sha | `01f285c7dd8c` |
+| Scanned head_sha | `08a15913cc83` |
 
 **Baseline:** none yet — counts are raw static signal, expect false positives. See [baselines](../../data/skillspector-baselines/README.md).
 
@@ -27,7 +27,7 @@
 | 🔴 Critical | `pyproject.toml:46` | Supply Chain | 0.9 | pyarrow |
 | 🔴 Critical | `pyproject.toml:59` | Supply Chain | 0.9 | pyyaml |
 | 🟠 High | `AGENTS.md:22` | Supply Chain | 0.9 | curl \| bash |
-| 🟠 High | `CHANGELOG.md:541` | Supply Chain | 0.9 | curl \| bash |
+| 🟠 High | `CHANGELOG.md:557` | Supply Chain | 0.9 | curl \| bash |
 | 🟠 High | `packaging/probe_installed.py:235` | Dangerous Code Execution | 0.85 | exec(compile(ast.Module(body=slicer, type_ignores=[]), str(football_path), "exec"), liga_mx) |
 | 🟠 High | `pyproject.toml:31` | Supply Chain | 0.8 | feedparser |
 | 🟠 High | `pyproject.toml:32` | Supply Chain | 0.8 | requests |
@@ -39,7 +39,7 @@
 | 🟠 High | `pyproject.toml:58` | Supply Chain | 0.8 | mcp |
 | 🟠 High | `pyproject.toml:58` | Supply Chain | 0.8 | mcp |
 | 🟠 High | `pyproject.toml:59` | Supply Chain | 0.8 | jinja2 |
-| 🟠 High | `site/build.py:689` | Data Exfiltration | 0.7 | os.environ.get("GITHUB_TOKEN |
+| 🟠 High | `site/build.py:709` | Data Exfiltration | 0.7 | os.environ.get("GITHUB_TOKEN |
 | 🟠 High | `site/og/og.html:2` | Prompt Injection | 0.7 | &lt;!--   Source for site/static/og.png (1200×630 social card). Regenerate with:   "/Applications/Google Chrome.app/Cont |
 | 🟠 High | `site/templates/index.html:66` | Prompt Injection | 0.7 | &lt;!-- HERO --> &lt;section class="hero">   &lt;div class="hero-bg" aria-hidden="true">     &lt;div class="hero-glow">& |
 | 🟠 High | `site/templates/index.html:159` | Prompt Injection | 0.7 | &lt;!-- STATS --> {% set n_stats = 3 + (1 if st.skill_installs_label else 0) + (1 if st.pypi_downloads_label else 0) + ( |
@@ -72,5 +72,5 @@
 | 🟠 High | `tests/test_release_038.py:47` | Data Exfiltration | 0.6 | os.environ.copy() |
 | 🟠 High | `tests/test_release_039.py:55` | Data Exfiltration | 0.6 | os.environ.copy() |
 
-_…and 335 more finding(s) — see the artifact JSON._
+_…and 349 more finding(s) — see the artifact JSON._
 

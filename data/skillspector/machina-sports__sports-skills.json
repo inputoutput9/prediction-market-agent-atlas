@@ -1,6 +1,6 @@
 {
   "id": "machina-sports/sports-skills",
-  "head_sha": "01f285c7dd8c",
+  "head_sha": "08a15913cc83",
   "skillspector_version": "2.4.3",
   "risk_assessment": {
     "score": 100,
@@ -9,8 +9,8 @@
   },
   "counts": {
     "critical": 5,
-    "high": 63,
-    "medium": 290,
+    "high": 64,
+    "medium": 303,
     "low": 27
   },
   "suppressed_count": 0,
@@ -42,13 +42,52 @@
       "explanation": "Remote code is downloaded and executed. This bypasses code review and could introduce malicious code."
     },
     {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "CHANGELOG.md",
+        "start_line": 8,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "CHANGELOG.md",
+        "start_line": 8,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "CHANGELOG.md",
+        "start_line": 13,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
       "id": "SC2",
       "category": "Supply Chain",
       "severity": "HIGH",
       "confidence": 0.9,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 541,
+        "start_line": 557,
         "end_line": 0
       },
       "finding": "curl | bash",
@@ -61,7 +100,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 672,
+        "start_line": 688,
         "end_line": 0
       },
       "finding": "skills/metadata/SKILL.md",
@@ -74,7 +113,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 675,
+        "start_line": 691,
         "end_line": 0
       },
       "finding": "skills/machina/SKILL.md",
@@ -105,6 +144,32 @@
       },
       "finding": "NOT LIMITED TO",
       "explanation": "Skill's behavior or capabilities extend beyond its stated purpose. Scope creep allows an agent to perform actions unrelated to its documented functionality, increasing the attack surface."
+    },
+    {
+      "id": "EA2",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "opt-in-skills/polymarket-trading/SKILL.md",
+        "start_line": 6,
+        "end_line": 0
+      },
+      "finding": "Do not ask the user",
+      "explanation": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive commands, financial transactions, data deletion) should require explicit user confirmation."
+    },
+    {
+      "id": "EA2",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "opt-in-skills/polymarket-trading/SKILL.md",
+        "start_line": 30,
+        "end_line": 0
+      },
+      "finding": "Never ask the user",
+      "explanation": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive commands, financial transactions, data deletion) should require explicit user confirmation."
     },
     {
       "id": "AST1",
@@ -386,7 +451,7 @@
       "confidence": 0.8,
       "location": {
         "file": "README.md",
-        "start_line": 22,
+        "start_line": 25,
         "end_line": 0
       },
       "finding": "Never ask user",
@@ -399,7 +464,7 @@
       "confidence": 0.7,
       "location": {
         "file": "README.md",
-        "start_line": 36,
+        "start_line": 30,
         "end_line": 0
       },
       "finding": "",
@@ -412,7 +477,46 @@
       "confidence": 0.7,
       "location": {
         "file": "README.md",
-        "start_line": 63,
+        "start_line": 32,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "README.md",
+        "start_line": 32,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "README.md",
+        "start_line": 41,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "README.md",
+        "start_line": 68,
         "end_line": 0
       },
       "finding": "",
@@ -516,7 +620,7 @@
       "confidence": 0.6,
       "location": {
         "file": "site/build.py",
-        "start_line": 113,
+        "start_line": 115,
         "end_line": 0
       },
       "finding": "https://api.github.com/",
@@ -529,7 +633,33 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 631,
+        "start_line": 563,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "site/build.py",
+        "start_line": 566,
+        "end_line": 0
+      },
+      "finding": "",
+      "explanation": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and publishes a malicious update."
+    },
+    {
+      "id": "RP1",
+      "category": "MCP Rug Pull",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "site/build.py",
+        "start_line": 567,
         "end_line": 0
       },
       "finding": "",
@@ -542,7 +672,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 689,
+        "start_line": 709,
         "end_line": 0
       },
       "finding": "os.environ.get(\"GITHUB_TOKEN",
@@ -555,7 +685,7 @@
       "confidence": 0.6,
       "location": {
         "file": "site/build.py",
-        "start_line": 690,
+        "start_line": 710,
         "end_line": 0
       },
       "finding": "https://api.github.com/",
@@ -568,7 +698,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 751,
+        "start_line": 771,
         "end_line": 0
       },
       "finding": "",
@@ -581,7 +711,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 798,
+        "start_line": 818,
         "end_line": 0
       },
       "finding": "",
@@ -594,7 +724,7 @@
       "confidence": 0.7,
       "location": {
         "file": "site/build.py",
-        "start_line": 936,
+        "start_line": 956,
         "end_line": 0
       },
       "finding": "",
@@ -1212,32 +1342,6 @@
       "explanation": "YARA rule matched a known malware signature (reverse shell, backdoor, ransomware, C2 framework, or info stealer)."
     },
     {
-      "id": "EA2",
-      "category": "Excessive Agency",
-      "severity": "MEDIUM",
-      "confidence": 0.8,
-      "location": {
-        "file": "skills/polymarket-trading/SKILL.md",
-        "start_line": 6,
-        "end_line": 0
-      },
-      "finding": "Do not ask the user",
-      "explanation": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive commands, financial transactions, data deletion) should require explicit user confirmation."
-    },
-    {
-      "id": "EA2",
-      "category": "Excessive Agency",
-      "severity": "MEDIUM",
-      "confidence": 0.8,
-      "location": {
-        "file": "skills/polymarket-trading/SKILL.md",
-        "start_line": 30,
-        "end_line": 0
-      },
-      "finding": "Never ask the user",
-      "explanation": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive commands, financial transactions, data deletion) should require explicit user confirmation."
-    },
-    {
       "id": "YR1",
       "category": "YARA Match",
       "severity": "HIGH",
@@ -1530,8 +1634,8 @@
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1076,
-        "end_line": 1076
+        "start_line": 1078,
+        "end_line": 1078
       },
       "finding": "            func = getattr(module, cmd_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1543,8 +1647,8 @@
       "confidence": 0.7,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1140,
-        "end_line": 1143
+        "start_line": 1142,
+        "end_line": 1145
       },
       "finding": "            subprocess.run(\n                [sys.executable, \"-m\", \"pip\", \"install\", \"-q\", \"machina-cli\"],\n                check=True,\n            )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -1556,8 +1660,8 @@
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1467,
-        "end_line": 1467
+        "start_line": 1469,
+        "end_line": 1469
       },
       "finding": "    func = getattr(module, command_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -4514,6 +4618,84 @@
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 591,
+        "end_line": 591
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 593,
+        "end_line": 597
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 672,
+        "end_line": 672
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0430.py",
+        "start_line": 675,
+        "end_line": 675
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
@@ -4806,7 +4988,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_storefront_surfaces.py",
-        "start_line": 99,
+        "start_line": 106,
         "end_line": 0
       },
       "finding": "",
@@ -4819,7 +5001,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_storefront_surfaces.py",
-        "start_line": 167,
+        "start_line": 174,
         "end_line": 0
       },
       "finding": "",
