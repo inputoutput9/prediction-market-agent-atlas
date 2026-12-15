@@ -13,7 +13,7 @@
 | Post-baseline counts | 🔴 3 C · 🟠 28 H · 🟡 53 M · ⚪ 13 L |
 | Suppressed by baseline | 19 |
 | Coverage | 100% (partial — LLM meta-analysis skipped) |
-| Scanned head_sha | `74d9a89d5e7d` |
+| Scanned head_sha | `51e87d6ec8b9` |
 
 **Baseline:** 19 finding(s) suppressed by a reviewed baseline.
 

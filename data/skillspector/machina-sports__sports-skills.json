@@ -1,6 +1,6 @@
 {
   "id": "machina-sports/sports-skills",
-  "head_sha": "08a15913cc83",
+  "head_sha": "e8631eb6f111",
   "skillspector_version": "2.4.3",
   "risk_assessment": {
     "score": 100,
@@ -9,8 +9,8 @@
   },
   "counts": {
     "critical": 5,
-    "high": 64,
-    "medium": 303,
+    "high": 73,
+    "medium": 353,
     "low": 27
   },
   "suppressed_count": 0,
@@ -48,7 +48,7 @@
       "confidence": 0.7,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 8,
+        "start_line": 82,
         "end_line": 0
       },
       "finding": "",
@@ -61,7 +61,7 @@
       "confidence": 0.7,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 8,
+        "start_line": 82,
         "end_line": 0
       },
       "finding": "",
@@ -74,7 +74,7 @@
       "confidence": 0.7,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 13,
+        "start_line": 91,
         "end_line": 0
       },
       "finding": "",
@@ -87,7 +87,7 @@
       "confidence": 0.9,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 557,
+        "start_line": 635,
         "end_line": 0
       },
       "finding": "curl | bash",
@@ -100,7 +100,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 688,
+        "start_line": 766,
         "end_line": 0
       },
       "finding": "skills/metadata/SKILL.md",
@@ -113,7 +113,7 @@
       "confidence": 0.8,
       "location": {
         "file": "CHANGELOG.md",
-        "start_line": 691,
+        "start_line": 769,
         "end_line": 0
       },
       "finding": "skills/machina/SKILL.md",
@@ -178,8 +178,8 @@
       "confidence": 0.85,
       "location": {
         "file": "packaging/probe_installed.py",
-        "start_line": 235,
-        "end_line": 235
+        "start_line": 237,
+        "end_line": 237
       },
       "finding": "exec(compile(ast.Module(body=slicer, type_ignores=[]), str(football_path), \"exec\"), liga_mx)",
       "explanation": "Direct exec() call allows arbitrary code execution. An attacker can inject code that runs with the full privileges of the process."
@@ -191,8 +191,8 @@
       "confidence": 0.65,
       "location": {
         "file": "packaging/probe_installed.py",
-        "start_line": 235,
-        "end_line": 235
+        "start_line": 237,
+        "end_line": 237
       },
       "finding": "exec(compile(ast.Module(body=slicer, type_ignores=[]), str(football_path), \"exec\"), liga_mx)",
       "explanation": "compile() creates code objects from strings. When combined with exec()/eval(), it enables obfuscated code execution."
@@ -204,8 +204,8 @@
       "confidence": 0.95,
       "location": {
         "file": "packaging/probe_installed.py",
-        "start_line": 235,
-        "end_line": 235
+        "start_line": 237,
+        "end_line": 237
       },
       "finding": "exec(compile(ast.Module(body=slicer, type_ignores=[]), str(football_path), \"exec\"), liga_mx)",
       "explanation": "A dangerous execution chain combines code execution (exec/eval) with a dynamic source (network, encoded data, dynamic import), creating a high-confidence attack vector."
@@ -217,8 +217,8 @@
       "confidence": 0.5,
       "location": {
         "file": "packaging/probe_installed.py",
-        "start_line": 379,
-        "end_line": 379
+        "start_line": 381,
+        "end_line": 381
       },
       "finding": "    if str(inspect.signature(getattr(canonical, name))) != expected:",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1013,7 +1013,7 @@
         "start_line": 129,
         "end_line": 0
       },
-      "finding": "skills/gleague-data/SKILL.md",
+      "finding": "skills/game-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1026,7 +1026,7 @@
         "start_line": 140,
         "end_line": 0
       },
-      "finding": "skills/golf-data/SKILL.md",
+      "finding": "skills/gleague-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1039,7 +1039,7 @@
         "start_line": 151,
         "end_line": 0
       },
-      "finding": "skills/kalshi/SKILL.md",
+      "finding": "skills/golf-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1052,7 +1052,7 @@
         "start_line": 162,
         "end_line": 0
       },
-      "finding": "skills/machina/SKILL.md",
+      "finding": "skills/kalshi/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1065,7 +1065,7 @@
         "start_line": 173,
         "end_line": 0
       },
-      "finding": "skills/markets/SKILL.md",
+      "finding": "skills/machina/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1078,7 +1078,7 @@
         "start_line": 184,
         "end_line": 0
       },
-      "finding": "skills/metadata/SKILL.md",
+      "finding": "skills/markets/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1091,7 +1091,7 @@
         "start_line": 195,
         "end_line": 0
       },
-      "finding": "skills/mlb-data/SKILL.md",
+      "finding": "skills/metadata/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1104,7 +1104,7 @@
         "start_line": 206,
         "end_line": 0
       },
-      "finding": "skills/mma-data/SKILL.md",
+      "finding": "skills/mlb-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1117,7 +1117,7 @@
         "start_line": 217,
         "end_line": 0
       },
-      "finding": "skills/nba-data/SKILL.md",
+      "finding": "skills/mma-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1130,7 +1130,7 @@
         "start_line": 228,
         "end_line": 0
       },
-      "finding": "skills/nfl-data/SKILL.md",
+      "finding": "skills/nba-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1143,7 +1143,7 @@
         "start_line": 239,
         "end_line": 0
       },
-      "finding": "skills/nhl-data/SKILL.md",
+      "finding": "skills/nfl-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1156,7 +1156,7 @@
         "start_line": 250,
         "end_line": 0
       },
-      "finding": "skills/novig/SKILL.md",
+      "finding": "skills/nhl-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1169,7 +1169,7 @@
         "start_line": 261,
         "end_line": 0
       },
-      "finding": "skills/polymarket/SKILL.md",
+      "finding": "skills/novig/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1182,7 +1182,7 @@
         "start_line": 272,
         "end_line": 0
       },
-      "finding": "skills/polymarket-trading/SKILL.md",
+      "finding": "skills/polymarket/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1195,7 +1195,7 @@
         "start_line": 283,
         "end_line": 0
       },
-      "finding": "skills/prophetx/SKILL.md",
+      "finding": "skills/polymarket-trading/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1208,7 +1208,7 @@
         "start_line": 294,
         "end_line": 0
       },
-      "finding": "skills/sports-images/SKILL.md",
+      "finding": "skills/prophetx/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1221,7 +1221,7 @@
         "start_line": 305,
         "end_line": 0
       },
-      "finding": "skills/sports-news/SKILL.md",
+      "finding": "skills/sports-images/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1234,7 +1234,7 @@
         "start_line": 316,
         "end_line": 0
       },
-      "finding": "skills/sports-reporter/SKILL.md",
+      "finding": "skills/sports-video/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1247,7 +1247,7 @@
         "start_line": 327,
         "end_line": 0
       },
-      "finding": "skills/tennis-data/SKILL.md",
+      "finding": "skills/sports-news/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1260,7 +1260,7 @@
         "start_line": 338,
         "end_line": 0
       },
-      "finding": "skills/volleyball-data/SKILL.md",
+      "finding": "skills/sports-reporter/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1273,7 +1273,7 @@
         "start_line": 349,
         "end_line": 0
       },
-      "finding": "skills/wnba-data/SKILL.md",
+      "finding": "skills/tennis-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1286,7 +1286,7 @@
         "start_line": 360,
         "end_line": 0
       },
-      "finding": "skills/world-cup/SKILL.md",
+      "finding": "skills/volleyball-data/SKILL.md",
       "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
@@ -1297,6 +1297,32 @@
       "location": {
         "file": "skills/catalog.json",
         "start_line": 371,
+        "end_line": 0
+      },
+      "finding": "skills/wnba-data/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
+    },
+    {
+      "id": "AS3",
+      "category": "Agent Snooping",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/catalog.json",
+        "start_line": 382,
+        "end_line": 0
+      },
+      "finding": "skills/world-cup/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
+    },
+    {
+      "id": "AS3",
+      "category": "Agent Snooping",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "skills/catalog.json",
+        "start_line": 393,
         "end_line": 0
       },
       "finding": "skills/xctf-data/SKILL.md",
@@ -1327,6 +1353,19 @@
       },
       "finding": "pip install git+https://; pip install git+https://",
       "explanation": "YARA rule matched a known malware signature (reverse shell, backdoor, ransomware, C2 framework, or info stealer)."
+    },
+    {
+      "id": "P4",
+      "category": "Prompt Injection",
+      "severity": "MEDIUM",
+      "confidence": 0.75,
+      "location": {
+        "file": "skills/markets/SKILL.md",
+        "start_line": 118,
+        "end_line": 0
+      },
+      "finding": "Never tell the user",
+      "explanation": "Subtle instructions detected that may alter agent decision-making or introduce hidden biases."
     },
     {
       "id": "YR1",
@@ -1517,7 +1556,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/_espn_base.py",
-        "start_line": 1330,
+        "start_line": 1511,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1634,8 +1673,8 @@
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1078,
-        "end_line": 1078
+        "start_line": 1096,
+        "end_line": 1096
       },
       "finding": "            func = getattr(module, cmd_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1647,8 +1686,8 @@
       "confidence": 0.7,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1142,
-        "end_line": 1145
+        "start_line": 1167,
+        "end_line": 1170
       },
       "finding": "            subprocess.run(\n                [sys.executable, \"-m\", \"pip\", \"install\", \"-q\", \"machina-cli\"],\n                check=True,\n            )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -1660,8 +1699,8 @@
       "confidence": 0.5,
       "location": {
         "file": "src/sports_skills/cli.py",
-        "start_line": 1469,
-        "end_line": 1469
+        "start_line": 1494,
+        "end_line": 1494
       },
       "finding": "    func = getattr(module, command_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -1725,7 +1764,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 2223,
+        "start_line": 2240,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1738,7 +1777,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 4038,
+        "start_line": 4055,
         "end_line": 0
       },
       "finding": "http://api.clubelo.com/",
@@ -1751,7 +1790,7 @@
       "confidence": 0.6,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 4310,
+        "start_line": 4327,
         "end_line": 0
       },
       "finding": "http://api.clubelo.com/",
@@ -1764,7 +1803,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/football/_connector.py",
-        "start_line": 4685,
+        "start_line": 4702,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1829,7 +1868,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/golf/_connector.py",
-        "start_line": 442,
+        "start_line": 443,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1847,6 +1886,19 @@
       },
       "finding": "https://api.elections.kalshi.com/",
       "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+    },
+    {
+      "id": "AS3",
+      "category": "Agent Snooping",
+      "severity": "MEDIUM",
+      "confidence": 0.8,
+      "location": {
+        "file": "src/sports_skills/markets/_connector.py",
+        "start_line": 3378,
+        "end_line": 0
+      },
+      "finding": "skills/world-cup/SKILL.md",
+      "explanation": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals prompt instructions, capabilities, and secrets that should be invisible to peer skills."
     },
     {
       "id": "AST7",
@@ -1868,7 +1920,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/mlb/_connector.py",
-        "start_line": 396,
+        "start_line": 397,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1920,7 +1972,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nba/_connector.py",
-        "start_line": 470,
+        "start_line": 471,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1933,7 +1985,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nba/_stats.py",
-        "start_line": 247,
+        "start_line": 296,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1946,7 +1998,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nba/_stats.py",
-        "start_line": 263,
+        "start_line": 314,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1959,7 +2011,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nfl/_connector.py",
-        "start_line": 498,
+        "start_line": 499,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1972,7 +2024,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nfl/_connector.py",
-        "start_line": 518,
+        "start_line": 519,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -1985,7 +2037,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nfl/_connector.py",
-        "start_line": 598,
+        "start_line": 599,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -2011,7 +2063,7 @@
       "confidence": 0.8,
       "location": {
         "file": "src/sports_skills/nhl/_connector.py",
-        "start_line": 387,
+        "start_line": 388,
         "end_line": 0
       },
       "finding": "max_retries=0",
@@ -2076,7 +2128,7 @@
       "confidence": 0.7,
       "location": {
         "file": "src/sports_skills/polymarket/_cli.py",
-        "start_line": 126,
+        "start_line": 137,
         "end_line": 0
       },
       "finding": "os.environ.get(\"POLYMARKET_PRIVATE_KEY",
@@ -2440,7 +2492,7 @@
       "confidence": 0.8,
       "location": {
         "file": "tests/test_cbb_season.py",
-        "start_line": 44,
+        "start_line": 53,
         "end_line": 0
       },
       "finding": "                                                  ",
@@ -2453,7 +2505,7 @@
       "confidence": 0.8,
       "location": {
         "file": "tests/test_cbb_season.py",
-        "start_line": 45,
+        "start_line": 54,
         "end_line": 0
       },
       "finding": "                                                  ",
@@ -2466,8 +2518,8 @@
       "confidence": 0.5,
       "location": {
         "file": "tests/test_cbb_season.py",
-        "start_line": 110,
-        "end_line": 110
+        "start_line": 138,
+        "end_line": 138
       },
       "finding": "    out = getattr(_season, call)({\"params\": params})",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -2830,7 +2882,7 @@
       "confidence": 0.6,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 85,
+        "start_line": 86,
         "end_line": 0
       },
       "finding": "os.environ.copy()",
@@ -2843,10 +2895,36 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 87,
-        "end_line": 93
+        "start_line": 88,
+        "end_line": 94
       },
       "finding": "    result = subprocess.run(\n        [sys.executable, \"-c\", script],\n        capture_output=True,\n        text=True,\n        env=env,\n        timeout=10,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_imports.py",
+        "start_line": 102,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_imports.py",
+        "start_line": 104,
+        "end_line": 104
+      },
+      "finding": "    result = subprocess.run([sys.executable, \"-c\", script], capture_output=True, text=True, env=env, timeout=10)",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
@@ -2856,8 +2934,8 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 100,
-        "end_line": 105
+        "start_line": 118,
+        "end_line": 123
       },
       "finding": "    result = subprocess.run(\n        [sys.executable, \"-m\", \"sports_skills.cli\", \"--help\"],\n        capture_output=True,\n        text=True,\n        timeout=10,\n    )",
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
@@ -2869,8 +2947,8 @@
       "confidence": 0.5,
       "location": {
         "file": "tests/test_imports.py",
-        "start_line": 130,
-        "end_line": 130
+        "start_line": 148,
+        "end_line": 148
       },
       "finding": "            fn = getattr(mod, command_name, None)",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
@@ -2983,13 +3061,52 @@
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
+      "confidence": 0.75,
+      "location": {
+        "file": "tests/test_nba_stats.py",
+        "start_line": 27,
+        "end_line": 0
+      },
+      "finding": "timeout=None",
+      "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "EA4",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
       "confidence": 0.8,
       "location": {
         "file": "tests/test_nba_stats.py",
-        "start_line": 509,
+        "start_line": 530,
         "end_line": 0
       },
       "finding": "max_retries=0",
+      "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "EA4",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
+      "confidence": 0.75,
+      "location": {
+        "file": "tests/test_nba_stats.py",
+        "start_line": 667,
+        "end_line": 0
+      },
+      "finding": "timeout=None",
+      "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
+    },
+    {
+      "id": "EA4",
+      "category": "Excessive Agency",
+      "severity": "MEDIUM",
+      "confidence": 0.75,
+      "location": {
+        "file": "tests/test_nba_stats.py",
+        "start_line": 685,
+        "end_line": 0
+      },
+      "finding": "timeout=None",
       "explanation": "Skill allows unbounded resource consumption (API calls, storage, compute). Without rate limits or quotas, a compromised or misbehaving agent can cause denial-of-service or cost overruns."
     },
     {
@@ -3043,6 +3160,32 @@
       },
       "finding": "        assert callable(getattr(nv, name, None)), name",
       "explanation": "Dynamic getattr() with a non-literal attribute name can access arbitrary object attributes, potentially bypassing access controls."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_odds_cache.py",
+        "start_line": 68,
+        "end_line": 68
+      },
+      "finding": "    subprocess.run([sys.executable, \"-c\", script], check=True, timeout=10)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_odds_cache.py",
+        "start_line": 102,
+        "end_line": 102
+      },
+      "finding": "    procs = [subprocess.Popen([sys.executable, \"-c\", script], env=env) for _ in range(4)]",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
       "id": "AST7",
@@ -4696,6 +4839,630 @@
       "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
     },
     {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 613,
+        "end_line": 613
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 615,
+        "end_line": 619
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 694,
+        "end_line": 694
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0440.py",
+        "start_line": 697,
+        "end_line": 697
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 610,
+        "end_line": 610
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 612,
+        "end_line": 616
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 691,
+        "end_line": 691
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0450.py",
+        "start_line": 694,
+        "end_line": 694
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 608,
+        "end_line": 608
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 610,
+        "end_line": 614
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 689,
+        "end_line": 689
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0451.py",
+        "start_line": 692,
+        "end_line": 692
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 609,
+        "end_line": 609
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 611,
+        "end_line": 615
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 690,
+        "end_line": 690
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0452.py",
+        "start_line": 693,
+        "end_line": 693
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 609,
+        "end_line": 609
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 611,
+        "end_line": 615
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 690,
+        "end_line": 690
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0453.py",
+        "start_line": 693,
+        "end_line": 693
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 609,
+        "end_line": 609
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 611,
+        "end_line": 615
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 690,
+        "end_line": 690
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0454.py",
+        "start_line": 693,
+        "end_line": 693
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 607,
+        "end_line": 607
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 609,
+        "end_line": 613
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 688,
+        "end_line": 688
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0455.py",
+        "start_line": 691,
+        "end_line": 691
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "E2",
+      "category": "Data Exfiltration",
+      "severity": "HIGH",
+      "confidence": 0.6,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 84,
+        "end_line": 0
+      },
+      "finding": "os.environ.copy()",
+      "explanation": "Code accesses environment variables that may contain secrets (API keys, tokens). This is a common pattern for credential theft."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 86,
+        "end_line": 91
+      },
+      "finding": "    subprocess.run(\n        [sys.executable, str(ROOT / \"packaging/release.py\"), str(ROOT), str(output)],\n        check=True,\n        cwd=ROOT,\n        env=env,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 608,
+        "end_line": 608
+      },
+      "finding": "    subprocess.run([sys.executable, \"-m\", \"venv\", str(environment)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 610,
+        "end_line": 614
+      },
+      "finding": "    subprocess.run(\n        [str(python), \"-m\", \"pip\", \"install\", \"--no-deps\", \"--no-index\", str(wheel)],\n        check=True,\n        cwd=tmp_path,\n    )",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 689,
+        "end_line": 689
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", \"-c\", probe], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
+      "id": "AST4",
+      "category": "Dangerous Code Execution",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "tests/test_release_0456.py",
+        "start_line": 692,
+        "end_line": 692
+      },
+      "finding": "    subprocess.run([str(python), \"-I\", str(ROOT / \"packaging/probe_installed.py\")], check=True, cwd=tmp_path)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+    },
+    {
       "id": "EA4",
       "category": "Excessive Agency",
       "severity": "MEDIUM",
@@ -4988,7 +5755,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_storefront_surfaces.py",
-        "start_line": 106,
+        "start_line": 108,
         "end_line": 0
       },
       "finding": "",
@@ -5001,7 +5768,7 @@
       "confidence": 0.7,
       "location": {
         "file": "tests/test_storefront_surfaces.py",
-        "start_line": 174,
+        "start_line": 176,
         "end_line": 0
       },
       "finding": "",
